@@ -9,7 +9,7 @@
 ###
 
 <p align="left">
-My name is <b>Amir Sam Jafari</b> and I'm a <b>Network & Software student</b> from <b>Iran</b>.
+My name is <b> Sam </b> and I'm a <b>Network & Software student</b> from <b>Iran</b>.
 </p>
 
 ###
